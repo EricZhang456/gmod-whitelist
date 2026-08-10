@@ -1,0 +1,15 @@
+{
+    "title": "Gmod Server Whitelist",
+    "type": "ServerContent",
+    "tags": [],
+    "ignore": [
+        ".gitignore",
+        "*.psd",
+        "*.vcproj",
+        "*.svn*",
+        ".git/*",
+        ".vscode/*",
+        "out/*",
+        "*.jpg"
+    ]
+}

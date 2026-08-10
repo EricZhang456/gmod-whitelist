@@ -44,10 +44,11 @@ local function IsSteamIdWhitelisted(str)
 end
 
 concommand.Add("gm_whitelist_reload", function (ply, cmd, args, argStr)
-    if ply ~= nil and not ply:IsAdmin() then
-        return
+    if SERVER then
+        if not IsValid(ply) or ply:IsAdmin() then
+            ParseConfig()
+        end
     end
-    ParseConfig()
 end, nil, "Reloads the whitelist")
 
 hook.Add("Initialize", "GmodWhitelistInitCallback", function()
