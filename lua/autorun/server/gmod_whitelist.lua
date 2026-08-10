@@ -32,6 +32,7 @@ local function ParseConfig()
         end
     end
     whitelistFile:Close()
+    ServerLog("Refreshed whitelisted users.")
 end
 
 local function IsSteamIdWhitelisted(str)
